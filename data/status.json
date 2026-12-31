@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-30T22:32:18.118Z",
+  "generatedAt": "2026-12-31T03:04:00.551Z",
   "schedule": "*/10 * * * *",
   "services": {
     "oxgn-csa": {
-      "lastPingAt": "2026-12-30T22:31:18.116Z",
+      "lastPingAt": "2026-12-31T03:04:00.386Z",
       "ok": false,
-      "statusCode": null,
-      "latencyMs": null,
-      "error": "Timed out after 60000ms",
-      "totalPings": 1763,
-      "consecutiveFailures": 1526
+      "statusCode": 429,
+      "latencyMs": 276,
+      "error": "HTTP 429",
+      "totalPings": 1764,
+      "consecutiveFailures": 1527
     },
     "oxgn-csa-api": {
-      "lastPingAt": "2026-12-30T22:32:18.117Z",
+      "lastPingAt": "2026-12-31T03:04:00.551Z",
       "ok": false,
-      "statusCode": null,
-      "latencyMs": null,
-      "error": "Timed out after 60000ms",
-      "totalPings": 1762,
-      "consecutiveFailures": 1526
+      "statusCode": 429,
+      "latencyMs": 164,
+      "error": "HTTP 429",
+      "totalPings": 1763,
+      "consecutiveFailures": 1527
     }
   }
 }
